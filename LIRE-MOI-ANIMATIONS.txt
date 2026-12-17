@@ -1,1 +1,1 @@
-Planche de six expressions reconstruite et découpée en 6 rangées de 4 poses. GIF courts avec pauses et retours. Variantes de câlin issues de la même planche, montages distincts. Les autres expressions anciennes sont conservées. Publier tous les fichiers à la racine du dépôt GitHub.
+Toutes les illustrations de Rakuen sont animées en boucle par défaut sur les neuf pages. Le bouton de pause est disponible partout et respecte la préférence de mouvement réduit. Transférer tous les fichiers sur GitHub Pages. Les dessins existants sont conservés.
