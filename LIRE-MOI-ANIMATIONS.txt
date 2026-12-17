@@ -1,1 +1,1 @@
-25 GIF animés. Colère, surprise, choc, tristesse et réflexion remplacés par des poses dessinées. Certaines séquences utilisent quatre poses distinctes et un retour en arrière. Les variantes de réflexion partagent une planche. Publication GitHub manuelle.
+Palette bleue validée : 24 GIF distincts, salut_2 reprend salut. Les PNG de pause sont extraits des nouveaux GIF. Publier tous les fichiers à la racine du dépôt GitHub. Les animations respectent la préférence de mouvement réduit et le bouton de pause.
