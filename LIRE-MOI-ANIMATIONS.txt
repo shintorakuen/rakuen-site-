@@ -1,1 +1,1 @@
-Mise à jour visuelle : salut, rire, approbation, gaming et tristesse. Les autres expressions restent dans leur version précédente. Transférer tous les fichiers HTML et le dossier assets à la racine du dépôt GitHub Pages. Aucun changement de configuration requis.
+Mise à jour : admiration et câlin (3 emplacements partagent le même GIF). Les autres animations sont conservées. La planche multi-expressions reçue est mal découpée et non intégrée. Décompresser et transférer tous les fichiers à la racine du dépôt GitHub.
