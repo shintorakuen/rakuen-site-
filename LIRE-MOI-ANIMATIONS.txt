@@ -1,0 +1,1 @@
+Animations issues des emojis originaux 128 px, agrandies à 256 px avec mouvements locaux (antenne, oreilles, bas du corps). Pas un rig anatomique complet. Les GIF dessinés précédents de salut, tristesse et biscuit sont conservés. Ne pas supprimer data. Site : transférer tous les fichiers et assets. Discord : fusionner cogs et assets, après sauvegarde. Tests réels non effectués.
