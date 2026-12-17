@@ -1,1 +1,1 @@
-Mise à jour : admiration et câlin (3 emplacements partagent le même GIF). Les autres animations sont conservées. La planche multi-expressions reçue est mal découpée et non intégrée. Décompresser et transférer tous les fichiers à la racine du dépôt GitHub.
+Planche de six expressions reconstruite et découpée en 6 rangées de 4 poses. GIF courts avec pauses et retours. Variantes de câlin issues de la même planche, montages distincts. Les autres expressions anciennes sont conservées. Publier tous les fichiers à la racine du dépôt GitHub.
