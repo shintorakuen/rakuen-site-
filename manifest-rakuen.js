@@ -45,7 +45,9 @@
         fragment.append(list);
       }
     } else {
-      for (const entry of entries) {
+      const ordered = key === "historique"
+        ? [...entries].sort((a, b) => b.ordre - a.ordre) : entries;
+      for (const entry of ordered) {
         fragment.append(element("h2", entry.title));
         if (key === "historique") {
           const repere = element("p", entry.repere);
@@ -65,7 +67,9 @@
       if (!valid(data)) return;
       const lists = Array.from(document.querySelectorAll("[data-rakuen-list]"));
       const updates = lists.filter(node => node.dataset.rakuenList !== "historique" ||
-        data.historique.every(entry => validText(entry.repere, 100)))
+        (data.historique.every(entry => validText(entry.repere, 100) &&
+          Number.isSafeInteger(entry.ordre) && entry.ordre > 0) &&
+          new Set(data.historique.map(entry => entry.ordre)).size === data.historique.length))
         .map(node => [node, render(node.dataset.rakuenList,
         data[node.dataset.rakuenList])]);
       const date = new Intl.DateTimeFormat("fr-FR", {
