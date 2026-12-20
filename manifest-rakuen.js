@@ -46,7 +46,13 @@
       }
     } else {
       for (const entry of entries) {
-        fragment.append(element("h2", entry.title), element("p", entry.description));
+        fragment.append(element("h2", entry.title));
+        if (key === "historique") {
+          const repere = element("p", entry.repere);
+          repere.className = "history-repere";
+          fragment.append(repere);
+        }
+        fragment.append(element("p", entry.description));
       }
     }
     return fragment;
@@ -58,14 +64,16 @@
       const data = await response.json();
       if (!valid(data)) return;
       const lists = Array.from(document.querySelectorAll("[data-rakuen-list]"));
-      const updates = lists.map(node => [node, render(node.dataset.rakuenList,
+      const updates = lists.filter(node => node.dataset.rakuenList !== "historique" ||
+        data.historique.every(entry => validText(entry.repere, 100)))
+        .map(node => [node, render(node.dataset.rakuenList,
         data[node.dataset.rakuenList])]);
       const date = new Intl.DateTimeFormat("fr-FR", {
         dateStyle: "long", timeStyle: "short", timeZone: "Europe/Paris"
       }).format(new Date(data.published_at));
       for (const [node, content] of updates) node.replaceChildren(content);
       for (const node of document.querySelectorAll("[data-rakuen-version]")) {
-        node.textContent = "Version publiée : " + data.revision + " · " + date + " (Paris)";
+        node.textContent = "Révision publiée : " + data.revision + " · Publication : " + date + " (Paris)";
       }
     } catch {
       // La documentation de référence reste accessible si la publication échoue.
